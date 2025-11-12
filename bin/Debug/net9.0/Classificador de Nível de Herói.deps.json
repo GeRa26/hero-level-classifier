@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Classificador de Nível de Herói/1.0.0": {
+        "runtime": {
+          "Classificador de Nível de Herói.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Classificador de Nível de Herói/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.AssemblyInfoInputs.cache
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.AssemblyInfo.cs
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.csproj.CoreCompileInputs.cache
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\bin\Debug\net9.0\Classificador de Nível de Herói.exe
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\bin\Debug\net9.0\Classificador de Nível de Herói.deps.json
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\bin\Debug\net9.0\Classificador de Nível de Herói.runtimeconfig.json
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\bin\Debug\net9.0\Classificador de Nível de Herói.dll
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\bin\Debug\net9.0\Classificador de Nível de Herói.pdb
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.dll
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\refint\Classificador de Nível de Herói.dll
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.pdb
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\Classificador de Nível de Herói.genruntimeconfig.cache
+C:\Users\geral\OneDrive\Área de Trabalho\Pasta do Dev\LOGICA DE PROG\FORMAÇÃO LP\Classificador de Nível de Herói\obj\Debug\net9.0\ref\Classificador de Nível de Herói.dll
