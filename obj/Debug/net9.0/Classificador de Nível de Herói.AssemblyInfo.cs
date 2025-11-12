@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Classificador de Nível de Herói")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f0ee49b3ba38011d664062b7328cca0bb2636de1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a326a1a7560afee59dd28eb581f238d4c32667f6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Classificador de Nível de Herói")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Classificador de Nível de Herói")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
