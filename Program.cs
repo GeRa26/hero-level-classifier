@@ -9,7 +9,7 @@ string level = "";
 
 if (XP < 1000)
 {
-     level = "Ferro";
+     level = "Iron";
 }
 else if (XP > 1001 && XP < 2000)
 {
@@ -17,27 +17,27 @@ else if (XP > 1001 && XP < 2000)
 }
 else if (XP > 2001 && XP < 5000)
 {
-     level = "Prata";
+     level = "Silver";
 }
 else if (XP > 5001 && XP < 7000)
 {
-     level = "Ouro";
+     level = "Gold";
 }
 else if (XP > 7001 && XP < 8000)
 {
-     level = "Platina";
+     level = "Platinum";
 }
 else if (XP > 8001 && XP < 9000)
 {
-     level = "Ascendente";
+     level = "Ascending";
 }
 else if (XP > 9001 && XP < 10000)
 {
-     level = "Imortal";
+     level = "Immortal";
 }
 else if (XP >= 10001)
 {
-     level = "Radiante";
+     level = "Radiant";
 }
 
-Console.WriteLine($"O Herói de nome **{name}** está no nível de **{level}**");
+Console.WriteLine($"The Hero **{name}** is at the level **{level}**");
